@@ -1,5 +1,5 @@
 # 💫 About Me:
-💻 Aspiring Full Stack Developer<br>📚 Passionate about learning and building projects<br>🌱 Continuously learning
+💻 Aspiring Full Stack Developer<br>📚 Passionate about learning and building projects<br>🌱 Continuously learning<br>
 Portfolio : https://anujapotdarporfolio.vercel.app/
 
 
